@@ -1,3 +1,6 @@
+https://lora.algokit.io/testnet/application/745460904
+<img width="1896" height="1029" alt="image" src="https://github.com/user-attachments/assets/5d9ec9b8-2f97-4f3e-8b35-fb8f68424cc9" />
+
 # algorandworkshop
 
 Welcome to your new AlgoKit project!
